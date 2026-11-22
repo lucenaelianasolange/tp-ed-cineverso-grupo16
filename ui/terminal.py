@@ -25,8 +25,8 @@ class Terminar():
         print("2. Buscar película por título")
         print("3. Buscar pelicula por categoria")
         print("4.Ver recomendaciones de películas")
-        print("5. Ver historial ")
-        print("6.Borrar historial de búsquedas")
+        print("5.Ver historial de peliculas")
+        print("6.Borrar historial de peliculas")
         print("7. Salir")
         print("#"*40)
 
